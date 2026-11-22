@@ -1,8 +1,8 @@
 class Suz < Formula
   desc "Statically typed programming language with checked arithmetic"
   homepage "https://github.com/TappoyGK/suz"
-  url "https://github.com/TappoyGK/suz/releases/download/v0.3.7/suz-macos-arm64.tar.gz"
-  sha256 "51fb0dd03d7a351e45e374a3f92033fb8f2d3dd4ff60d8d874d990f77acf8162"
+  url "https://github.com/TappoyGK/suz/releases/download/v0.3.8/suz-macos-arm64.tar.gz"
+  sha256 "d5854b03bcebba61ae6841fae15688029ccf3ed8d262f8d988c6b3eb3d8b7441"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on arch: :arm64
