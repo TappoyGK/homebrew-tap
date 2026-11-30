@@ -1,8 +1,8 @@
 class Suz < Formula
   desc "Statically typed programming language with checked arithmetic"
   homepage "https://github.com/TappoyGK/suz"
-  url "https://github.com/TappoyGK/suz/releases/download/v0.3.8/suz-macos-arm64.tar.gz"
-  sha256 "d5854b03bcebba61ae6841fae15688029ccf3ed8d262f8d988c6b3eb3d8b7441"
+  url "https://github.com/TappoyGK/suz/releases/download/v0.3.9/suz-macos-arm64.tar.gz"
+  sha256 "a63b0c7d33a8117ac2aacc708fc59f814beafea967076fe620462be3bdb30373"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on arch: :arm64
@@ -22,7 +22,7 @@ class Suz < Formula
     assert_equal "suz v#{version}\n", shell_output("#{bin}/suz --version")
     (testpath/"hello.suz").write <<~SUZ
       fn main() -> u8 {
-          log info `Hello, Suz!`
+          log info "Hello, Suz!"
           return 0
       }
     SUZ
